@@ -1,0 +1,1 @@
+console.log("Hello Rushikesh! I am learning JavaScript.");
